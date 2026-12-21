@@ -43,9 +43,20 @@ robotics and the development of innovative engineering solutions.
 
 ### Software Development & Tools
 
-[![Software](https://skillicons.dev/icons?i=django,git,github,linux,vscode,arduino,grafana)](https://skillicons.dev)
+[![Software](https://skillicons.dev/icons?i=django,git,github,linux,vscode)](https://skillicons.dev)
+
+### Databases & Data Visualization
+
+[![Databases](https://skillicons.dev/icons?i=mysql,grafana)](https://skillicons.dev)
+![InfluxDB](https://img.shields.io/badge/InfluxDB-22ADF6?style=for-the-badge&logo=influxdb&logoColor=white)
+
+- MySQL
+- InfluxDB
+- Grafana
 
 ### Electronics & Industrial Automation
+
+[![Electronics](https://skillicons.dev/icons?i=arduino)](https://skillicons.dev)
 
 - Embedded Systems (ESP32)
 - PLC Programming & TIA Portal
@@ -61,4 +72,4 @@ robotics and the development of innovative engineering solutions.
 
 ## Contact
 
-- rafa.morgado.8@outlook.pt
+[![Email](https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:rafa.morgado.8@outlook.pt)
