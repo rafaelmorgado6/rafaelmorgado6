@@ -46,7 +46,7 @@ and applying my knowledge to real-world problems.
 
 ### Software Development & Tools
 
-[![Software](https://skillicons.dev/icons?i=django,react,nodejs,git,github,linux,vscode)](https://skillicons.dev)
+[![Software](https://skillicons.dev/icons?i=django,git,github,linux,vscode,arduino,grafana)](https://skillicons.dev)
 
 ### Electronics & Industrial Automation
 
