@@ -11,9 +11,6 @@ electronics, robotics, computer vision and artificial intelligence.
 I'm particularly interested in autonomous systems, intelligent
 robotics and the development of innovative engineering solutions.
 
-I enjoy solving technical challenges, exploring new technologies
-and applying my knowledge to real-world problems.
-
 ## Education
 
 - **MSc in Robotics and Intelligent Systems** — University of Aveiro
