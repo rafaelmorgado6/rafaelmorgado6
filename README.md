@@ -58,9 +58,7 @@ robotics and the development of innovative engineering solutions.
 - Computer Vision & 3D Perception
 - Artificial Intelligence & Machine Learning
 - Embedded Systems
-- Research & Development
 
 ## Contact
 
-- Based in Portugal
-- Open to junior engineering and R&D opportunities
+- rafa.morgado.8@outlook.pt
