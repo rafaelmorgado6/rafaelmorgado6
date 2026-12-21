@@ -23,7 +23,7 @@ and applying my knowledge to real-world problems.
 
 ### Programming Languages
 
-[![Languages](https://skillicons.dev/icons?i=python,c,cpp,matlab,js,vhdl)](https://skillicons.dev)
+[![Languages](https://skillicons.dev/icons?i=python,c,cpp,matlab)](https://skillicons.dev)
 
 ### Robotics & Computer Vision
 
