@@ -1,7 +1,7 @@
 
 # Hi, I'm Rafael Morgado 👋
 
-### Robotics Engineer | Computer Vision | Artificial Intelligence
+### Robotics Engineer | Computer Vision | Artificial Intelligence | Industrial Automation
 
 ## About Me
 
